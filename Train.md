@@ -1,4 +1,4 @@
-# Training
+# Train
 
 The second step in the DAIY pipeline is training the inference model. The default model used for this step is the [TriDet](https://github.com/dingfengshi/tridetplus/tree/main) model. Once the model is trained, the checkpointed weights will be saved accordingly so that the model can be loaded anytime in the future.
 
